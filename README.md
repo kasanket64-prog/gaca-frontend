@@ -1,4 +1,4 @@
-# GACA frontend
+# (Project) GACA — Frontend
 
 This repository currently serves as a placeholder for the GACA frontend.
 
